@@ -1,0 +1,21 @@
+{
+  "title": "Finite support for the spherical causal action and the sharp threshold on S^2",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Zhang, Qiwei"
+    }
+  ],
+  "description": "<p>On the two-sphere the spherical causal action admits a finitely supported minimizer for every parameter. All minimizers have finite support precisely when τ ≥ √(3/2), and for τ ≥ √2 their support size is of order τ². The paper also classifies minimizers in the higher-dimensional moment regime and proves finiteness with support of order τᵈ for cutoffs h ≥ 1/2.</p>",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "causal variational principle",
+    "spherical energy",
+    "finite support",
+    "moment cubature",
+    "cutoff contacts",
+    "transport stability"
+  ]
+}

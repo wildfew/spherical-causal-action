@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the preprint as follows."
+title: "Finite support for the spherical causal action and the sharp threshold on S^2"
+authors:
+  - family-names: Zhang
+    given-names: Qiwei
+version: "1.0.0"
+keywords:
+  - causal variational principle
+  - spherical energy
+  - finite support
+  - cutoff contacts
+preferred-citation:
+  type: unpublished
+  title: "Finite support for the spherical causal action and the sharp threshold on S^2"
+  authors:
+    - family-names: Zhang
+      given-names: Qiwei
+  year: 2026
