@@ -2,6 +2,8 @@
 
 **[Read the paper (PDF)](PAPER.pdf)** · **[Download the PDF](https://github.com/wildfew/spherical-causal-action/raw/refs/heads/main/PAPER.pdf)**
 
+[Cite on Zenodo · DOI 10.5281/zenodo.24827691](https://doi.org/10.5281/zenodo.24827691)
+
 
 Finster and Schiefeneder conjectured that the spherical causal action on $S^2$ always admits a finitely supported minimizer, and that every minimizer has finite support for $\tau>\sqrt2$. The paper proves both finite-support claims and finds the exact threshold for the second. [Conjectures 2.1–2.2](https://arxiv.org/abs/1012.1589v4)
 
